@@ -757,7 +757,7 @@
     position: absolute;
     left: -1%;
     top: 320%;
-    z-index:0;
+    opacity: 50%;
 }
 
 .sparks {
